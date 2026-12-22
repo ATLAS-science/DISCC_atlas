@@ -1,0 +1,22 @@
+# Settings of the DISCC atlas. Read by tools/build_atlas.py.
+id: discc
+short: "DISCC"
+name: "Workshop on Data Integrity and Secure Cloud Computing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DISCC_atlas
+site: https://atlas-science.github.io/DISCC_atlas/
+intro: >-
+  Every circle is a person who took part in DISCC, the Workshop on Data Integrity and Secure Cloud Computing:
+  a workshop on two worries about computing in the cloud: is the result right, and does nobody else see the data.
+  It met with MICRO in 2022 and 2023, and with HPCA in 2025.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://dtrilla.github.io/discc-workshop-2022/, https://dtrilla.github.io/discc-workshop-2023/, https://disccworkshop.org/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

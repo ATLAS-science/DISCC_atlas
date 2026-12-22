@@ -1,0 +1,48 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:subhankar-pal-dblpcaexedda,Subhankar Pal,,1,0,0,0,0,3,0,2022,2025,2022 2023 2025,0,3,high,one spelling of the name
+name:brandon-reagen-dblpbdfxicad,Brandon Reagen,,1,0,0,0,0,1,0,2023,2023,2023,1,0,high,one spelling of the name
+name:evgeny-manzhosov-dblpcfcxfgce,Evgeny Manzhosov,,1,0,0,0,0,0,0,2023,2023,2023,1,1,high,one spelling of the name
+name:jaiyoung-park-dblpchjxcdjh,Jaiyoung Park,,1,0,0,0,0,0,0,2023,2023,2023,0,2,high,one spelling of the name
+name:jianqiao-mo-dblpcgaxeade,Jianqiao Mo,,1,0,0,0,0,0,0,2023,2023,2023,1,0,high,one spelling of the name
+name:simha-sethumadhavan-dblpegxgfc,Simha Sethumadhavan,,1,0,0,0,0,0,0,2023,2023,2023,1,1,high,one spelling of the name
+name:wenjie-xiong-dblpbhhxccfh,Wenjie Xiong,,1,0,0,0,0,0,0,2023,2023,2023,0,4,high,one spelling of the name
+name:pradip-bose-dblpcbxegbc,Pradip Bose,,0,0,0,0,0,7,0,2022,2025,2022 2023 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:jennifer-dworak-dblpdxjenniferdworak,Jennifer Dworak,,0,0,0,0,0,5,0,2022,2025,2022 2023 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:chris-wilkerson-dblpjjxhgj,Chris Wilkerson,,0,0,0,0,0,4,0,2022,2025,2022 2023 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:subhasish-mitra-dblpdaxefgb,Subhasish Mitra,,0,0,0,0,0,4,0,2022,2025,2022 2023 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:augusto-vega-dblpfixihfg,Augusto Vega,,0,0,0,0,0,3,0,2022,2025,2022 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:karthik-swaminathan-dblpbdxdhbb,Karthik Swaminathan,,0,0,0,0,0,3,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:nathan-manohar-dblpcafxcega,Nathan Manohar,,0,0,0,0,0,2,0,2022,2025,2022 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:nir-drucker-dblpbhjxhecb,Nir Drucker,,0,0,0,0,0,2,0,2022,2025,2022 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:ramon-bertran-dblpfixibgf,Ramon Bertran,,0,0,0,0,0,2,0,2022,2025,2022 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:silvio-dragone-dblpiixchih,Silvio Dragone,,0,0,0,0,0,2,0,2023,2025,2023 2025,0,-1,medium,"speaker or session chair only, known by name"
+name:ajay-joshi-dblpcdxdcja,Ajay Joshi,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:alexander-coyle-dblpdhhxajji,Alexander Coyle,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:alper-buyuktosunoglu-dblpbixcigd,Alper Buyuktosunoglu,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:ankur-srivastava-dblpidxbgjf,Ankur Srivastava,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:aporva-amarnath-dblpcaexedjg,Aporva Amarnath,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:asmita-pal-dblpcaexfjaf,Asmita Pal,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:ayaz-akram-dblpbjaxfbgb,Ayaz Akram,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:bharat-sukhwani-dblpfdxeffi,Bharat Sukhwani,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:daniel-sanchez-dblpghxcadayd,Daniel Sanchez,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:david-trilla-dblpbhjxdcai,David Trilla,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:ehud-aharoni-dblpicxdghe,Ehud Aharoni,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:gefei-zuo-dblpccaxghge,Gefei Zuo,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:hans-jacobson-dblpbddxdabf,Hans Jacobson,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:hayim-shaul-dblpgfxfeeh,Hayim Shaul,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:hui-jiang,Hui Jiang,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:irith-pomeranz-dblppxirithpomeranz,Irith Pomeranz,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:jason-lowe-power-dblpbdixebgg,Jason Lowe-Power,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:jiacheng-ma-dblpbicxgegj,Jiacheng Ma,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:kundan-nepal-dblpiixedff,Kundan Nepal,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:mattias-mazzanti,Mattias Mazzanti,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:nandhini-chandramoorthy-dblpcjxbbegj,Nandhini Chandramoorthy,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:omri-soceanu-dblpbgixjjji,Omri Soceanu,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:philip-restle-dblprxphilliprestle,Philip Restle,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:rama-govindaraju-dblpccxbehh,Rama Govindaraju,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:rosario-cammarota-dblpbexjjch,Rosario Cammarota,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:sean-peisert-dblpeaxejdi,Sean Peisert,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:sreejit-chakravarty-dblpdaxdigh,Sreejit Chakravarty,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:theodore-w-manikas-dblpbcxebfa,Theodore W. Manikas,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:venkatesh-akella-dblpaxvenkateshakella,Venkatesh Akella,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:yongmo-park-dblpcjgxbceb,Yongmo Park,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"

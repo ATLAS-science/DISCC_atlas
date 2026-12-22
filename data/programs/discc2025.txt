@@ -1,0 +1,15 @@
+# DISCC 2025 (3rd DISCC), held with HPCA 2025
+# source: https://disccworkshop.org/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Pradip Bose {Pradip Bose Dblpcbxegbc} [organizer]; Augusto Vega {Augusto Vega Dblpfixihfg} [organizer]; Karthik Swaminathan {Karthik Swaminathan Dblpbdxdhbb} [organizer]; Jennifer Dworak {Jennifer Dworak Dblpdxjenniferdworak} [organizer]; Subhasish Mitra {Subhasish Mitra Dblpdaxefgb} [organizer]; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj} [organizer]; Nandhini Chandramoorthy {Nandhini Chandramoorthy Dblpcjxbbegj} [organizer]; Nathan Manohar {Nathan Manohar Dblpcafxcega} [organizer]; Nir Drucker {Nir Drucker Dblpbhjxhecb} [organizer]; Silvio Dragone {Silvio Dragone Dblpiixchih} [organizer]
+@session Programme | 
+@talk HELayers-driven Data-Secure Computing (with FHENDI (HPCA 2025) as an illustrative target hardware accelerator) | Ehud Aharoni {Ehud Aharoni Dblpicxdghe}; Subhankar Pal {Subhankar Pal Dblpcaexedda}; Aporva Amarnath {Aporva Amarnath Dblpcaexedjg}; Yongmo Park {Yongmo Park Dblpcjgxbceb}; Hayim Shaul {Hayim Shaul Dblpgfxfeeh}
+@keynote Verification and Validation of Hardware Security Constructs | Ankur Srivastava {Ankur Srivastava Dblpidxbgjf}
+@talk Quantifying the Bit-Error Resilience of FHE Compute | Augusto Vega {Augusto Vega Dblpfixihfg}; Mattias Mazzanti
+@talk DESC: A Trusted Execution Environment for Confidential Computing on RISC-V | Jason Lowe-Power {Jason Lowe-Power Dblpbdixebgg}; Ayaz Akram {Ayaz Akram Dblpbjaxfbgb}; Venkatesh Akella {Venkatesh Akella Dblpaxvenkateshakella}; Sean Peisert {Sean Peisert Dblpeaxejdi}
+@keynote Structural Tests with Functional Flavor to Address Silent Data Corruption Caused by Hardware Defects | Irith Pomeranz {Irith Pomeranz Dblppxirithpomeranz}
+@talk Silent Data Corruption (SDC) Challenges in Large-Scale Computing — A Discussion | Pradip Bose {Pradip Bose Dblpcbxegbc}; Karthik Swaminathan {Karthik Swaminathan Dblpbdxdhbb}
+@talk Robust Power Management (RPM) | Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}; Pradip Bose {Pradip Bose Dblpcbxegbc}; Ramon Bertran {Ramon Bertran Dblpfixibgf}; Philip Restle {Philip Restle Dblprxphilliprestle}
+@talk SER Vulnerability Assessment with a Focus on SDC | Karthik Swaminathan {Karthik Swaminathan Dblpbdxdhbb}; Hans Jacobson {Hans Jacobson Dblpbddxdabf}; Pradip Bose {Pradip Bose Dblpcbxegbc}

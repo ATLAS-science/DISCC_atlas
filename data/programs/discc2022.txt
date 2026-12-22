@@ -1,0 +1,14 @@
+# DISCC 2022 (1st DISCC), held with MICRO 2022
+# source: https://dtrilla.github.io/discc-workshop-2022/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | David Trilla {David Trilla Dblpbhjxdcai} [organizer]; Pradip Bose {Pradip Bose Dblpcbxegbc} [organizer]; Augusto Vega {Augusto Vega Dblpfixihfg} [organizer]; Jennifer Dworak {Jennifer Dworak Dblpdxjenniferdworak} [organizer]; Subhasish Mitra {Subhasish Mitra Dblpdaxefgb} [organizer]; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj} [organizer]; Ramon Bertran {Ramon Bertran Dblpfixibgf} [organizer]; Nathan Manohar {Nathan Manohar Dblpcafxcega} [organizer]; Nir Drucker {Nir Drucker Dblpbhjxhecb} [organizer]; Subhankar Pal {Subhankar Pal Dblpcaexedda} [organizer]
+@session Programme | 
+@keynote Circuit Structures for Enhancing Efficient Defect Detection | Jennifer Dworak {Jennifer Dworak Dblpdxjenniferdworak}
+@talk Efficient Runtime Mercurial Core Detection with Core-Specific Test Case Synthesis | Jiacheng Ma {Jiacheng Ma Dblpbicxgegj}
+@talk Tolerate Silent Data Errors with Coded Computation | Gefei Zuo {Gefei Zuo Dblpccaxghge}
+@keynote An Architecture to Accelerate Computation on Encrypted Data | Daniel Sanchez {Daniel Sanchez Dblpghxcadayd}
+@talk Prune, Permute and Expand: Efficient Machine Learning under Non-Client-Aided Homomorphic Encryption | Subhankar Pal {Subhankar Pal Dblpcaexedda}
+@talk Characterizing Memory Side Channels in FHE Applications | Asmita Pal {Asmita Pal Dblpcaexfjaf}
+@panel Discussion on Data Integrity and Secure Cloud Computing | Rama Govindaraju {Rama Govindaraju Dblpccxbehh} [panelist]; Sreejit Chakravarty {Sreejit Chakravarty Dblpdaxdigh} [panelist]; Subhasish Mitra {Subhasish Mitra Dblpdaxefgb} [panelist]
