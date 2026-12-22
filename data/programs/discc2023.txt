@@ -1,0 +1,16 @@
+# DISCC 2023 (2nd DISCC), held with MICRO 2023
+# source: https://dtrilla.github.io/discc-workshop-2023/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Pradip Bose {Pradip Bose Dblpcbxegbc} [organizer]; Jennifer Dworak {Jennifer Dworak Dblpdxjenniferdworak} [organizer]; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj} [organizer]; Subhasish Mitra {Subhasish Mitra Dblpdaxefgb} [organizer]; Omri Soceanu {Omri Soceanu Dblpbgixjjji} [organizer]; Silvio Dragone {Silvio Dragone Dblpiixchih} [organizer]
+@session Programme | 
+@invited Fully Homomorphic Encryption-based Cloud Computing: Opportunities, Challenges, and (Some) Solutions | Ajay Joshi {Ajay Joshi Dblpcdxdcja}
+Fully Homomorphic Encryption for Computer Architects: A Fundamental Characterization Study | Subhankar Pal {Subhankar Pal Dblpcaexedda}
+Toward Practical Privacy-Preserving Convolutional Neural Networks Exploiting Fully Homomorphic Encryption | Jaiyoung Park {Jaiyoung Park Dblpchjxcdjh}
+Accelerating Garbled Circuits by Hardware-Software Co-Design | Jianqiao Mo {Jianqiao Mo Dblpcgaxeade}; Brandon Reagen {Brandon Reagen Dblpbdfxicad}
+@invited Towards Practical Privacy-Preserving Neural Inference | Brandon Reagen {Brandon Reagen Dblpbdfxicad}
+Amplification of Errors by Encryption | Evgeny Manzhosov {Evgeny Manzhosov Dblpcfcxfgce}; Simha Sethumadhavan {Simha Sethumadhavan Dblpegxgfc}
+SecNDP: Secure Near-Data Processing with Untrusted Memory | Wenjie Xiong {Wenjie Xiong Dblpbhhxccfh}
+@panel Data Integrity in Encrypted Computation: Impossible Proposition? | Bharat Sukhwani {Bharat Sukhwani Dblpfdxeffi} [moderator]; Pradip Bose {Pradip Bose Dblpcbxegbc} [moderator]
+@talk Unlocking the future: Intel HERACLES and The Dawn of Encrypted Computing | Rosario Cammarota {Rosario Cammarota Dblpbexjjch}; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj}
+@talk Leveraging Canary Flip-Flops in MISR for Superior SDC Detection | Alexander Coyle {Alexander Coyle Dblpdhhxajji}; Hui Jiang; Jennifer Dworak {Jennifer Dworak Dblpdxjenniferdworak}; Theodore W. Manikas {Theodore W. Manikas Dblpbcxebfa}; Kundan Nepal {Kundan Nepal Dblpiixedff}

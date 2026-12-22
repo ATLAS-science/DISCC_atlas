@@ -1,0 +1,35 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,discc2022.txt
+1,2022,talk,Organizing committee,David Trilla (organizer); Pradip Bose (organizer); Augusto Vega (organizer); Jennifer Dworak (organizer); Subhasish Mitra (organizer); Chris Wilkerson (organizer); Ramon Bertran (organizer); Nathan Manohar (organizer); Nir Drucker (organizer); Subhankar Pal (organizer),Organizers,,discc2022.txt
+1,2022,session,Programme,,,,discc2022.txt
+1,2022,keynote,Circuit Structures for Enhancing Efficient Defect Detection,Jennifer Dworak,Programme,,discc2022.txt
+1,2022,talk,Efficient Runtime Mercurial Core Detection with Core-Specific Test Case Synthesis,Jiacheng Ma,Programme,,discc2022.txt
+1,2022,talk,Tolerate Silent Data Errors with Coded Computation,Gefei Zuo,Programme,,discc2022.txt
+1,2022,keynote,An Architecture to Accelerate Computation on Encrypted Data,Daniel Sanchez,Programme,,discc2022.txt
+1,2022,talk,"Prune, Permute and Expand: Efficient Machine Learning under Non-Client-Aided Homomorphic Encryption",Subhankar Pal,Programme,,discc2022.txt
+1,2022,talk,Characterizing Memory Side Channels in FHE Applications,Asmita Pal,Programme,,discc2022.txt
+1,2022,panel,Discussion on Data Integrity and Secure Cloud Computing,Rama Govindaraju (panelist); Sreejit Chakravarty (panelist); Subhasish Mitra (panelist),Programme,,discc2022.txt
+2,2023,session,Organizers,,,,discc2023.txt
+2,2023,talk,Organizing committee,Pradip Bose (organizer); Jennifer Dworak (organizer); Chris Wilkerson (organizer); Subhasish Mitra (organizer); Omri Soceanu (organizer); Silvio Dragone (organizer),Organizers,,discc2023.txt
+2,2023,session,Programme,,,,discc2023.txt
+2,2023,invited,"Fully Homomorphic Encryption-based Cloud Computing: Opportunities, Challenges, and (Some) Solutions",Ajay Joshi,Programme,,discc2023.txt
+2,2023,paper,Fully Homomorphic Encryption for Computer Architects: A Fundamental Characterization Study,Subhankar Pal,Programme,,discc2023.txt
+2,2023,paper,Toward Practical Privacy-Preserving Convolutional Neural Networks Exploiting Fully Homomorphic Encryption,Jaiyoung Park,Programme,,discc2023.txt
+2,2023,paper,Accelerating Garbled Circuits by Hardware-Software Co-Design,Jianqiao Mo; Brandon Reagen,Programme,,discc2023.txt
+2,2023,invited,Towards Practical Privacy-Preserving Neural Inference,Brandon Reagen,Programme,,discc2023.txt
+2,2023,paper,Amplification of Errors by Encryption,Evgeny Manzhosov; Simha Sethumadhavan,Programme,,discc2023.txt
+2,2023,paper,SecNDP: Secure Near-Data Processing with Untrusted Memory,Wenjie Xiong,Programme,,discc2023.txt
+2,2023,panel,Data Integrity in Encrypted Computation: Impossible Proposition?,Bharat Sukhwani (moderator); Pradip Bose (moderator),Programme,,discc2023.txt
+2,2023,talk,Unlocking the future: Intel HERACLES and The Dawn of Encrypted Computing,Rosario Cammarota; Chris Wilkerson,Programme,,discc2023.txt
+2,2023,talk,Leveraging Canary Flip-Flops in MISR for Superior SDC Detection,Alexander Coyle; Hui Jiang; Jennifer Dworak; Theodore W. Manikas; Kundan Nepal,Programme,,discc2023.txt
+3,2025,session,Organizers,,,,discc2025.txt
+3,2025,talk,Organizing committee,Pradip Bose (organizer); Augusto Vega (organizer); Karthik Swaminathan (organizer); Jennifer Dworak (organizer); Subhasish Mitra (organizer); Chris Wilkerson (organizer); Nandhini Chandramoorthy (organizer); Nathan Manohar (organizer); Nir Drucker (organizer); Silvio Dragone (organizer),Organizers,,discc2025.txt
+3,2025,session,Programme,,,,discc2025.txt
+3,2025,talk,HELayers-driven Data-Secure Computing (with FHENDI (HPCA 2025) as an illustrative target hardware accelerator),Ehud Aharoni; Subhankar Pal; Aporva Amarnath; Yongmo Park; Hayim Shaul,Programme,,discc2025.txt
+3,2025,keynote,Verification and Validation of Hardware Security Constructs,Ankur Srivastava,Programme,,discc2025.txt
+3,2025,talk,Quantifying the Bit-Error Resilience of FHE Compute,Augusto Vega; Mattias Mazzanti,Programme,,discc2025.txt
+3,2025,talk,DESC: A Trusted Execution Environment for Confidential Computing on RISC-V,Jason Lowe-Power; Ayaz Akram; Venkatesh Akella; Sean Peisert,Programme,,discc2025.txt
+3,2025,keynote,Structural Tests with Functional Flavor to Address Silent Data Corruption Caused by Hardware Defects,Irith Pomeranz,Programme,,discc2025.txt
+3,2025,talk,Silent Data Corruption (SDC) Challenges in Large-Scale Computing — A Discussion,Pradip Bose; Karthik Swaminathan,Programme,,discc2025.txt
+3,2025,talk,Robust Power Management (RPM),Alper Buyuktosunoglu; Pradip Bose; Ramon Bertran; Philip Restle,Programme,,discc2025.txt
+3,2025,talk,SER Vulnerability Assessment with a Focus on SDC,Karthik Swaminathan; Hans Jacobson; Pradip Bose,Programme,,discc2025.txt

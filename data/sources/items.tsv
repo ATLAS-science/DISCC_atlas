@@ -1,0 +1,36 @@
+# One row per programme item of DISCC. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://dtrilla.github.io/discc-workshop-2022/
+2022	talk	Organizing committee	David Trilla [organizer]#179/3208;Pradip Bose [organizer]#21/4612;Augusto Vega [organizer]#58/8756;Jennifer Dworak [organizer]#d/JenniferDworak;Subhasish Mitra [organizer]#30/4561;Chris Wilkerson [organizer]#99/769;Ramon Bertran [organizer]#58/8165;Nathan Manohar [organizer]#205/2460;Nir Drucker [organizer]#179/7421;Subhankar Pal [organizer]#204/4330	https://dtrilla.github.io/discc-workshop-2022/
+2022	session	Programme		https://dtrilla.github.io/discc-workshop-2022/
+2022	keynote	Circuit Structures for Enhancing Efficient Defect Detection	Jennifer Dworak#d/JenniferDworak	https://dtrilla.github.io/discc-workshop-2022/
+2022	talk	Efficient Runtime Mercurial Core Detection with Core-Specific Test Case Synthesis	Jiacheng Ma#182/6469	https://dtrilla.github.io/discc-workshop-2022/
+2022	talk	Tolerate Silent Data Errors with Coded Computation	Gefei Zuo#220/6764	https://dtrilla.github.io/discc-workshop-2022/
+2022	keynote	An Architecture to Accelerate Computation on Encrypted Data	Daniel Sanchez#67/2030-3	https://dtrilla.github.io/discc-workshop-2022/
+2022	talk	Prune, Permute and Expand: Efficient Machine Learning under Non-Client-Aided Homomorphic Encryption	Subhankar Pal#204/4330	https://dtrilla.github.io/discc-workshop-2022/
+2022	talk	Characterizing Memory Side Channels in FHE Applications	Asmita Pal#204/5905	https://dtrilla.github.io/discc-workshop-2022/
+2022	panel	Discussion on Data Integrity and Secure Cloud Computing	Rama Govindaraju [panelist]#22/1477;Sreejit Chakravarty [panelist]#30/3867;Subhasish Mitra [panelist]#30/4561	https://dtrilla.github.io/discc-workshop-2022/
+2023	session	Organizers		https://dtrilla.github.io/discc-workshop-2023/
+2023	talk	Organizing committee	Pradip Bose [organizer]#21/4612;Jennifer Dworak [organizer]#d/JenniferDworak;Chris Wilkerson [organizer]#99/769;Subhasish Mitra [organizer]#30/4561;Omri Soceanu [organizer]#168/9998;Silvio Dragone [organizer]#88/2787	https://dtrilla.github.io/discc-workshop-2023/
+2023	session	Programme		https://dtrilla.github.io/discc-workshop-2023/
+2023	invited	Fully Homomorphic Encryption-based Cloud Computing: Opportunities, Challenges, and (Some) Solutions	Ajay Joshi#23/3290	https://dtrilla.github.io/discc-workshop-2023/
+2023	paper	Fully Homomorphic Encryption for Computer Architects: A Fundamental Characterization Study	Subhankar Pal#204/4330	https://dtrilla.github.io/discc-workshop-2023/
+2023	paper	Toward Practical Privacy-Preserving Convolutional Neural Networks Exploiting Fully Homomorphic Encryption	Jaiyoung Park#279/2397	https://dtrilla.github.io/discc-workshop-2023/
+2023	paper	Accelerating Garbled Circuits by Hardware-Software Co-Design	Jianqiao Mo#260/4034;Brandon Reagen#135/8203	https://dtrilla.github.io/discc-workshop-2023/
+2023	invited	Towards Practical Privacy-Preserving Neural Inference	Brandon Reagen#135/8203	https://dtrilla.github.io/discc-workshop-2023/
+2023	paper	Amplification of Errors by Encryption	Evgeny Manzhosov#252/5624;Simha Sethumadhavan#46/652	https://dtrilla.github.io/discc-workshop-2023/
+2023	paper	SecNDP: Secure Near-Data Processing with Untrusted Memory	Wenjie Xiong#177/2257	https://dtrilla.github.io/discc-workshop-2023/
+2023	panel	Data Integrity in Encrypted Computation: Impossible Proposition?	Bharat Sukhwani [moderator]#53/4558;Pradip Bose [moderator]#21/4612	https://dtrilla.github.io/discc-workshop-2023/
+2023	talk	Unlocking the future: Intel HERACLES and The Dawn of Encrypted Computing	Rosario Cammarota#14/9927;Chris Wilkerson#99/769	https://dtrilla.github.io/discc-workshop-2023/
+2023	talk	Leveraging Canary Flip-Flops in MISR for Superior SDC Detection	Alexander Coyle#377/0998;Hui Jiang#;Jennifer Dworak#d/JenniferDworak;Theodore W. Manikas#12/4150;Kundan Nepal#88/4355	https://dtrilla.github.io/discc-workshop-2023/
+2025	session	Organizers		https://disccworkshop.org/
+2025	talk	Organizing committee	Pradip Bose [organizer]#21/4612;Augusto Vega [organizer]#58/8756;Karthik Swaminathan [organizer]#13/3711;Jennifer Dworak [organizer]#d/JenniferDworak;Subhasish Mitra [organizer]#30/4561;Chris Wilkerson [organizer]#99/769;Nandhini Chandramoorthy [organizer]#29/11469;Nathan Manohar [organizer]#205/2460;Nir Drucker [organizer]#179/7421;Silvio Dragone [organizer]#88/2787	https://disccworkshop.org/
+2025	session	Programme		https://disccworkshop.org/
+2025	talk	HELayers-driven Data-Secure Computing (with FHENDI (HPCA 2025) as an illustrative target hardware accelerator)	Ehud Aharoni#82/3674;Subhankar Pal#204/4330;Aporva Amarnath#204/4396;Yongmo Park#296/1241;Hayim Shaul#65/5447	https://disccworkshop.org/
+2025	keynote	Verification and Validation of Hardware Security Constructs	Ankur Srivastava#83/1695	https://disccworkshop.org/
+2025	talk	Quantifying the Bit-Error Resilience of FHE Compute	Augusto Vega#58/8756;Mattias Mazzanti#	https://disccworkshop.org/
+2025	talk	DESC: A Trusted Execution Environment for Confidential Computing on RISC-V	Jason Lowe-Power#138/4166;Ayaz Akram#190/5161;Venkatesh Akella#a/VenkateshAkella;Sean Peisert#40/4938	https://disccworkshop.org/
+2025	keynote	Structural Tests with Functional Flavor to Address Silent Data Corruption Caused by Hardware Defects	Irith Pomeranz#p/IrithPomeranz	https://disccworkshop.org/
+2025	talk	Silent Data Corruption (SDC) Challenges in Large-Scale Computing — A Discussion	Pradip Bose#21/4612;Karthik Swaminathan#13/3711	https://disccworkshop.org/
+2025	talk	Robust Power Management (RPM)	Alper Buyuktosunoglu#18/2863;Pradip Bose#21/4612;Ramon Bertran#58/8165;Philip Restle#r/PhillipRestle	https://disccworkshop.org/
+2025	talk	SER Vulnerability Assessment with a Focus on SDC	Karthik Swaminathan#13/3711;Hans Jacobson#133/3015;Pradip Bose#21/4612	https://disccworkshop.org/
